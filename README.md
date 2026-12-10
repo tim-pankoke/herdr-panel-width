@@ -5,6 +5,8 @@ per tab: whether it is open, which panel, and its width. Switch to a tab and
 the panel goes back to how you left it there; open, close or drag it and that
 tab keeps the change.
 
+![Three tabs: tests with the panel closed, code with Files narrow, docs with Changes wide; switching tabs brings each back](demo.gif)
+
 Built against herdr-app 0.1.21. Two parts:
 
 - `mods/panel-width/`: its own mod, for the width.
